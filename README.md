@@ -31,4 +31,8 @@ Built by team brAIn.gAIm at Hackathon Fulda 2026 — see the original organisati
 
 ## My role
 
-Frontend Engineering
+**Frontend Engineering**
+
+- Built the video upload feature (Angular/TypeScript): upload page, file validation, and upload to the CDN and backend, with unit tests
+- Added a Wordle mini-game to the game hub
+- Fixed an issue blocking large video uploads
