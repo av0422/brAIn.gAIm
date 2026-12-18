@@ -27,7 +27,7 @@ To work on a single service, see the README inside its folder. The slides run wi
 
 ## Team & credits
 
-Built by team brAIn.gAIm at a hackathon — see the original organisation at https://github.com/brAIn-gAIm.
+Built by team brAIn.gAIm at Hackathon Fulda 2026 — see the original organisation at https://github.com/brAIn-gAIm.
 
 ## My role
 
